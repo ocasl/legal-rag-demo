@@ -1,0 +1,28 @@
+{
+  "_说明": "每部法律的原文来源。条文均从下列官方/政府网站页面逐条对照录入（核对日期 2026-12-29），并用第二个来源交叉核对。只收录核对一致的条文，拿不准的不收。",
+  "刑法": {
+    "full_name": "中华人民共和国刑法",
+    "version": "1997年修订，经至2020年《刑法修正案（十一）》修正文本；所收第65、78、79、81-86条",
+    "source": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_890f1333b6284c3cbb225c3cd2647c4b.html%E3%80%82",
+    "cross_check": "https://fgw.sh.gov.cn/cmsres/9a/9ae88331d59044f9b96501d905f31973/db2b692c27807b6afb53c7572d1c18a9.pdf",
+    "note": "2023年《刑法修正案（十二）》未修改上述条文；入库前仍建议对照国家法律法规数据库 flk.npc.gov.cn 复核"
+  },
+  "刑事诉讼法": {
+    "full_name": "中华人民共和国刑事诉讼法",
+    "version": "2018年修正；所收第273、274条",
+    "source": "https://www.gjxfj.gov.cn/2018-10/26/c_139960140.htm",
+    "cross_check": "http://gongbao.court.gov.cn/Details/b772fbc86b46cdf2eddda464ef3325.html"
+  },
+  "监狱法": {
+    "full_name": "中华人民共和国监狱法",
+    "version": "2012年修正；所收第32-34条",
+    "source": "https://xzfy.moj.gov.cn/c/2021-01-06/487856.shtml",
+    "cross_check": "https://www.zsfy.gov.cn/Article/view/cateid/7383/id/48881.html"
+  },
+  "减刑假释规定": {
+    "full_name": "最高人民法院关于办理减刑、假释案件具体应用法律的规定（法释〔2016〕23号）",
+    "version": "2017年1月1日起施行；所收第3、4、5、22-31条",
+    "source": "http://gdga.gd.gov.cn/xxgk/flfg/content/post_1088996.html",
+    "cross_check": "https://www.sdcourt.gov.cn/ytzyfy/402518/402565/1442799/index.html"
+  }
+}
